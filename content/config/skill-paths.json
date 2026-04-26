@@ -1,0 +1,25 @@
+{
+  "skill_paths": [
+    {
+      "slug": "charging-specialist",
+      "name": "Charging Specialist",
+      "description": "Owns charging-related calls end-to-end: home install advice, public network triage, Supercharger setup, error code resolution.",
+      "primary_domains": ["charging"],
+      "kpis": ["FCR on charging calls", "AHT on charging calls"]
+    },
+    {
+      "slug": "dreamdrive-specialist",
+      "name": "DreamDrive Specialist",
+      "description": "Handles ADAS expectation-setting and Hands-Free Drive Assist questions with legally-precise language.",
+      "primary_domains": ["dreamdrive", "soft-skills"],
+      "kpis": ["CSAT on ADAS calls", "Escalation rate on legal-sensitive language"]
+    },
+    {
+      "slug": "delivery-experience-specialist",
+      "name": "Delivery Experience Specialist",
+      "description": "Owns the post-delivery follow-up arc: software orientation, app pairing, first-call resolution on common new-owner issues.",
+      "primary_domains": ["software", "models", "soft-skills"],
+      "kpis": ["CSAT on delivery follow-ups", "30-day repeat-call rate"]
+    }
+  ]
+}

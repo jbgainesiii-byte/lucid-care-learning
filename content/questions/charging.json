@@ -1,0 +1,34 @@
+{
+  "questions": [
+    {
+      "id": "charging-001",
+      "topic_slug": "charging",
+      "question_text": "A customer with a 2025 Air Pure asks why their home Level 1 charging only adds 35 miles overnight. What is the correct response?",
+      "options": [
+        "Open a service ticket for a battery diagnostic.",
+        "Confirm they are using a standard 120V outlet, explain that Level 1 adds 3-5 miles per hour, and walk them through Level 2 options.",
+        "Recommend they switch to DC fast charging only.",
+        "Tell them to try a different outlet and call back."
+      ],
+      "correct_index": 1,
+      "explanation": "35 miles overnight is exactly what Level 1 (120V) delivers. The battery is fine; the customer's expectation was off. Always confirm outlet type before escalating.",
+      "difficulty": "foundation",
+      "skill_paths": ["charging-specialist"]
+    },
+    {
+      "id": "charging-002",
+      "topic_slug": "charging",
+      "question_text": "A Gravity owner reports their first Tesla Supercharger session pulled only ~50 kW. Which explanation is correct?",
+      "options": [
+        "The Gravity is software-limited to 50 kW on Tesla networks.",
+        "They were on a V3 Supercharger; Lucid vehicles are limited to V3's ~50 kW because of cable/CCS adapter constraints. V4 stalls deliver up to ~300 kW.",
+        "Their battery was likely above 80%, where charging always tapers to 50 kW.",
+        "Tesla throttles non-Tesla vehicles at all stations."
+      ],
+      "correct_index": 1,
+      "explanation": "Lucid Supercharger access launched July 31, 2025. V3 stalls cap non-Tesla vehicles at ~45-50 kW due to the CCS adapter and cable; V4 stalls deliver full speed. Always check stall version before troubleshooting.",
+      "difficulty": "standard",
+      "skill_paths": ["charging-specialist"]
+    }
+  ]
+}

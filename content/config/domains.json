@@ -1,0 +1,40 @@
+{
+  "domains": [
+    {
+      "slug": "charging",
+      "name": "Charging",
+      "description": "Connector standards, charging speeds, Tesla Supercharger access, home charging realities, public network compatibility, common error troubleshooting.",
+      "sort_order": 1
+    },
+    {
+      "slug": "models",
+      "name": "Models and Trims",
+      "description": "Air and Gravity lineups, specs, prices, trim differences, target buyers, model-year changes through 2026.",
+      "sort_order": 2
+    },
+    {
+      "slug": "dreamdrive",
+      "name": "DreamDrive and ADAS",
+      "description": "Base vs Pro, Hands-Free Drive Assist rollout, legal-language sensitivities (never \"self-driving\"), framing against Tesla's marketing.",
+      "sort_order": 3
+    },
+    {
+      "slug": "software",
+      "name": "Software and App",
+      "description": "Lucid UX versions, app capabilities, mobile key vs app, known software issues, soft-reset vs escalation triage.",
+      "sort_order": 4
+    },
+    {
+      "slug": "service",
+      "name": "Service and Ownership",
+      "description": "Warranty terms, service network, mobile service capabilities, recall handling, parts availability.",
+      "sort_order": 5
+    },
+    {
+      "slug": "soft-skills",
+      "name": "Soft Skills and De-escalation",
+      "description": "Validation, fact-gathering, accurate documentation, handling emotionally-charged calls.",
+      "sort_order": 6
+    }
+  ]
+}

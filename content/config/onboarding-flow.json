@@ -1,0 +1,28 @@
+{
+  "diagnostic": {
+    "question_count": 20,
+    "topic_distribution": {
+      "charging": 4,
+      "models": 4,
+      "dreamdrive": 3,
+      "software": 3,
+      "service": 3,
+      "soft-skills": 3
+    }
+  },
+  "foundation_modules": [
+    { "topic_slug": "charging",    "lesson_slug": "charging-foundations",          "estimated_minutes": 35 },
+    { "topic_slug": "models",      "lesson_slug": "air-and-gravity-foundations",   "estimated_minutes": 30 },
+    { "topic_slug": "dreamdrive",  "lesson_slug": "dreamdrive-foundations",        "estimated_minutes": 40 },
+    { "topic_slug": "software",    "lesson_slug": "software-and-app-foundations",  "estimated_minutes": 30 },
+    { "topic_slug": "service",     "lesson_slug": "service-and-warranty-foundations", "estimated_minutes": 35 },
+    { "topic_slug": "soft-skills", "lesson_slug": "de-escalation-foundations",     "estimated_minutes": 40 }
+  ],
+  "graduation_criteria": {
+    "all_foundations_complete": true,
+    "min_scenarios_completed": 10,
+    "min_average_scenario_score": 0.75,
+    "no_topic_below_band": 2,
+    "manager_approval_required": true
+  }
+}
